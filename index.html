@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="https://github.com/vishaltakkar2028" target="_blank" class="github-btn">GitHub</a>
+
+<div class="toggle">
+    <button onclick="toggleTheme()">Toggle</button>
+</div>
+
+<button class="add-btn" onclick="openModal()">+ Add Contact</button>
+
+<div class="container">
+    <h1>Contact Manager</h1>
+    <ul id="list"></ul>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <h3>Add Contact</h3>
+
+        <input id="name" placeholder="Name">
+        <input id="phone" placeholder="Phone">
+        <button onclick="addContact()">Add</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
